@@ -46,9 +46,13 @@
 
     * 1D, 2D, 3D 유닛의 분할, 선, 면, 다면체 표시를  이용한 차원의 분할을 이용한 게임
 ![1](https://user-images.githubusercontent.com/45159242/49147006-d1ec8880-f346-11e8-9f64-255402c54d6b.PNG)
-![2](https://user-images.githubusercontent.com/45159242/49147007-d1ec8880-f346-11e8-9e83-520022901496.PNG)
-![3](https://user-images.githubusercontent.com/45159242/49147005-d153f200-f346-11e8-9b30-5784b5dfab9a.PNG)
+선의 시점
 
+![2](https://user-images.githubusercontent.com/45159242/49147007-d1ec8880-f346-11e8-9e83-520022901496.PNG)
+면의 시점
+
+![3](https://user-images.githubusercontent.com/45159242/49147005-d153f200-f346-11e8-9b30-5784b5dfab9a.PNG)
+다면체 시점
 
 * 게임의 목적
 

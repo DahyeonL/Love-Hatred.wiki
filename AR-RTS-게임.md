@@ -45,6 +45,9 @@
     * 밑의 차원은 상위의 차원에 간섭할 수 없고 상위의 차원은 밑의 차원에 간섭이 가능하다 - 라는 성질을 이용한 컨셉 
 
     * 1D, 2D, 3D 유닛의 분할, 선, 면, 다면체 표시를  이용한 차원의 분할을 이용한 게임
+![1](https://user-images.githubusercontent.com/45159242/49147006-d1ec8880-f346-11e8-9f64-255402c54d6b.PNG)
+![2](https://user-images.githubusercontent.com/45159242/49147007-d1ec8880-f346-11e8-9e83-520022901496.PNG)
+![3](https://user-images.githubusercontent.com/45159242/49147005-d153f200-f346-11e8-9b30-5784b5dfab9a.PNG)
 
 
 * 게임의 목적

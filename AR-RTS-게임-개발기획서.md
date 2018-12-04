@@ -45,6 +45,14 @@
 
 * ARise : 
 
+![default](https://user-images.githubusercontent.com/45159242/49145321-db73f180-f342-11e8-9508-9bddfd9fddef.jpg)
+         
+         ![2](https://user-images.githubusercontent.com/45159242/49145342-e7f84a00-f342-11e8-96e9-0af87a80546f.jpg)
+
+         이 사진들처럼 시점의 변화를 이용한 이어짐과 거리의 변화를 이용하여 유닛의 이동을 제어할 수 있게 한다.
+
+* 스타크래프트 : 다양한 종족과 다양한 전략 구상
+
 #### 1.6. 차별점 및 재미 요소
 
 * 시점 변화를 통한 특별한 이동
